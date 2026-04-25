@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ML-Fuse Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>ML-Fuse Live Metrics</h1>
+      <div class="metrics-grid">
+        <div class="card">
+          <h3>Reads</h3>
+          <p id="read-count">0</p>
+        </div>
+        <div class="card">
+          <h3>Writes</h3>
+          <p id="write-count">0</p>
+        </div>
+        <div class="card">
+          <h3>Hit Rate</h3>
+          <p id="hit-rate">0%</p>
+        </div>
+        <div class="card">
+          <h3>Hits / Misses</h3>
+          <p id="hits-misses">0 / 0</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
